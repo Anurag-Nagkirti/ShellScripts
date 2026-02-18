@@ -1,0 +1,6 @@
+line 1 I am Anurag
+line 2 I am from Kolhapur
+line 3 currently living in Pune
+line 4 Working in IT
+line 5 Practicing scripting
+line 6 End

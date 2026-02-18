@@ -1,0 +1,20 @@
+ls: invalid option -- '0'
+Try 'ls --help' for more information.
+total 56
+-rw-r--r-- 1 root root    0 Feb 11 12:13 -rocky.txt
+-rwxr-xr-x 1 root root  420 Feb 11 12:44 associative_array.sh
+-rwxr-xr-x 1 root root  522 Feb 11 14:07 chatty_count.sh
+-rwxr-xr-x 1 root root  207 Feb 11 13:55 count_task.sh
+-rwxr-xr-x 1 root root  285 Feb 11 13:54 disk_task.sh
+-rwxr-xr-x 1 root root  566 Feb 10 19:19 function_process_understanding.sh
+-rwxr-xr-x 1 root root  118 Feb 10 20:46 function_variable.sh
+-rw-r--r-- 1 root root  138 Feb 11 11:56 heavy.conf
+-rw-r--r-- 1 root root    0 Feb 11 11:56 heavy.conf.lock
+-rwxr-xr-x 1 root root  332 Feb 11 13:53 math_task.sh
+-rwxr-xr-x 1 root root 1006 Feb 11 11:55 mutex_update_config.sh
+-rw------- 1 root root 5738 Feb 11 14:23 nohup.out
+-rw-r--r-- 1 root root   64 Feb 11 14:38 output.txt
+---x--x--x 1 root root  276 Feb 10 17:42 simple_script.sh
+-rwxr-xr-x 1 root root  246 Feb 11 13:35 subshell.sh
+ls: invalid option -- '0'
+Try 'ls --help' for more information.
